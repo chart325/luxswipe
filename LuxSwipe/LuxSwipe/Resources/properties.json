@@ -1,0 +1,1327 @@
+[
+  {
+    "id": "villa-aurora",
+    "title": "Villa Aurora",
+    "location": "Cannes, France",
+    "price": "€55,000,000",
+    "price_raw": 55000000,
+    "currency": "EUR",
+    "bedrooms": 14,
+    "bathrooms": 9,
+    "surface_m2": 688,
+    "property_type": "Villa",
+    "description": "Spectacular property offering a rare combination of privacy, luxury, and location. The interiors showcase exquisite design with hand-selected materials from around the world.",
+    "images": [
+      "https://picsum.photos/seed/villa-aurora-0/800/600",
+      "https://picsum.photos/seed/villa-aurora-1/800/600",
+      "https://picsum.photos/seed/villa-aurora-2/800/600",
+      "https://picsum.photos/seed/villa-aurora-3/800/600",
+      "https://picsum.photos/seed/villa-aurora-4/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/villa-aurora",
+    "tags": [
+      "panoramic view",
+      "golf course",
+      "private beach",
+      "home cinema",
+      "marina"
+    ]
+  },
+  {
+    "id": "palazzo-del-mare",
+    "title": "Palazzo del Mare",
+    "location": "Amalfi Coast, Italy",
+    "price": "€68,000,000",
+    "price_raw": 68000000,
+    "currency": "EUR",
+    "bedrooms": 7,
+    "bathrooms": 6,
+    "surface_m2": 4442,
+    "property_type": "Palace",
+    "description": "A rare gem in a coveted location, this stunning property boasts magnificent interiors, expansive outdoor spaces, and world-class amenities. The perfect retreat for the most discerning buyer.",
+    "images": [
+      "https://picsum.photos/seed/palazzo-del-mare-0/800/600",
+      "https://picsum.photos/seed/palazzo-del-mare-1/800/600",
+      "https://picsum.photos/seed/palazzo-del-mare-2/800/600",
+      "https://picsum.photos/seed/palazzo-del-mare-3/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/palazzo-del-mare",
+    "tags": [
+      "pool",
+      "spa",
+      "wine cellar",
+      "marina",
+      "golf course",
+      "gym"
+    ]
+  },
+  {
+    "id": "château-de-la-roche",
+    "title": "Château de la Roche",
+    "location": "Loire Valley, France",
+    "price": "€150,000,000",
+    "price_raw": 150000000,
+    "currency": "EUR",
+    "bedrooms": 5,
+    "bathrooms": 4,
+    "surface_m2": 2070,
+    "property_type": "Château",
+    "description": "Spectacular property offering a rare combination of privacy, luxury, and location. The interiors showcase exquisite design with hand-selected materials from around the world.",
+    "images": [
+      "https://picsum.photos/seed/château-de-la-roche-0/800/600",
+      "https://picsum.photos/seed/château-de-la-roche-1/800/600",
+      "https://picsum.photos/seed/château-de-la-roche-2/800/600",
+      "https://picsum.photos/seed/château-de-la-roche-3/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/château-de-la-roche",
+    "tags": [
+      "sea view",
+      "spa",
+      "wine cellar",
+      "golf course",
+      "rooftop terrace",
+      "tennis court"
+    ]
+  },
+  {
+    "id": "the-pinnacle",
+    "title": "The Pinnacle",
+    "location": "Dubai, UAE",
+    "price": "$9,500,000",
+    "price_raw": 9500000,
+    "currency": "USD",
+    "bedrooms": 9,
+    "bathrooms": 10,
+    "surface_m2": 2708,
+    "property_type": "Estate",
+    "description": "This architectural masterpiece sits on a prime plot with sweeping views. Featuring state-of-the-art technology, premium finishes, and generous living spaces designed for both entertainment and privacy.",
+    "images": [
+      "https://picsum.photos/seed/the-pinnacle-0/800/600",
+      "https://picsum.photos/seed/the-pinnacle-1/800/600",
+      "https://picsum.photos/seed/the-pinnacle-2/800/600",
+      "https://picsum.photos/seed/the-pinnacle-3/800/600",
+      "https://picsum.photos/seed/the-pinnacle-4/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/the-pinnacle",
+    "tags": [
+      "sea view",
+      "garden",
+      "panoramic view",
+      "helipad",
+      "infinity pool",
+      "wine cellar"
+    ]
+  },
+  {
+    "id": "villa-serenity",
+    "title": "Villa Serenity",
+    "location": "Mykonos, Greece",
+    "price": "€5,800,000",
+    "price_raw": 5800000,
+    "currency": "EUR",
+    "bedrooms": 11,
+    "bathrooms": 5,
+    "surface_m2": 3358,
+    "property_type": "Palace",
+    "description": "Spectacular property offering a rare combination of privacy, luxury, and location. The interiors showcase exquisite design with hand-selected materials from around the world.",
+    "images": [
+      "https://picsum.photos/seed/villa-serenity-0/800/600",
+      "https://picsum.photos/seed/villa-serenity-1/800/600",
+      "https://picsum.photos/seed/villa-serenity-2/800/600",
+      "https://picsum.photos/seed/villa-serenity-3/800/600",
+      "https://picsum.photos/seed/villa-serenity-4/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/villa-serenity",
+    "tags": [
+      "gym",
+      "ski-in/ski-out",
+      "home cinema",
+      "sea view",
+      "elevator"
+    ]
+  },
+  {
+    "id": "casa-del-sol",
+    "title": "Casa del Sol",
+    "location": "Marbella, Spain",
+    "price": "€4,500,000",
+    "price_raw": 4500000,
+    "currency": "EUR",
+    "bedrooms": 7,
+    "bathrooms": 4,
+    "surface_m2": 1466,
+    "property_type": "Townhouse",
+    "description": "Prestigious estate featuring elegant proportions, premium finishes, and breathtaking surroundings. A true sanctuary that offers the pinnacle of refined living.",
+    "images": [
+      "https://picsum.photos/seed/casa-del-sol-0/800/600",
+      "https://picsum.photos/seed/casa-del-sol-1/800/600",
+      "https://picsum.photos/seed/casa-del-sol-2/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/casa-del-sol",
+    "tags": [
+      "infinity pool",
+      "garden",
+      "ski-in/ski-out",
+      "private beach"
+    ]
+  },
+  {
+    "id": "alpine-lodge",
+    "title": "Alpine Lodge",
+    "location": "Gstaad, Switzerland",
+    "price": "CHF42,000,000",
+    "price_raw": 42000000,
+    "currency": "CHF",
+    "bedrooms": 13,
+    "bathrooms": 11,
+    "surface_m2": 2789,
+    "property_type": "Penthouse",
+    "description": "A rare gem in a coveted location, this stunning property boasts magnificent interiors, expansive outdoor spaces, and world-class amenities. The perfect retreat for the most discerning buyer.",
+    "images": [
+      "https://picsum.photos/seed/alpine-lodge-0/800/600",
+      "https://picsum.photos/seed/alpine-lodge-1/800/600",
+      "https://picsum.photos/seed/alpine-lodge-2/800/600",
+      "https://picsum.photos/seed/alpine-lodge-3/800/600",
+      "https://picsum.photos/seed/alpine-lodge-4/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/alpine-lodge",
+    "tags": [
+      "smart home",
+      "marina",
+      "ski-in/ski-out",
+      "pool",
+      "vineyard"
+    ]
+  },
+  {
+    "id": "the-belvedere",
+    "title": "The Belvedere",
+    "location": "Lake Como, Italy",
+    "price": "€22,000,000",
+    "price_raw": 22000000,
+    "currency": "EUR",
+    "bedrooms": 13,
+    "bathrooms": 4,
+    "surface_m2": 3393,
+    "property_type": "Château",
+    "description": "A trophy property in an unrivaled setting. This magnificent residence offers resort-style amenities, stunning architecture, and seamless indoor-outdoor living at its finest.",
+    "images": [
+      "https://picsum.photos/seed/the-belvedere-0/800/600",
+      "https://picsum.photos/seed/the-belvedere-1/800/600",
+      "https://picsum.photos/seed/the-belvedere-2/800/600",
+      "https://picsum.photos/seed/the-belvedere-3/800/600",
+      "https://picsum.photos/seed/the-belvedere-4/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/the-belvedere",
+    "tags": [
+      "marina",
+      "staff quarters",
+      "wine cellar",
+      "garden"
+    ]
+  },
+  {
+    "id": "villa-océane",
+    "title": "Villa Océane",
+    "location": "Saint-Tropez, France",
+    "price": "€5,800,000",
+    "price_raw": 5800000,
+    "currency": "EUR",
+    "bedrooms": 5,
+    "bathrooms": 4,
+    "surface_m2": 3406,
+    "property_type": "Palace",
+    "description": "A rare gem in a coveted location, this stunning property boasts magnificent interiors, expansive outdoor spaces, and world-class amenities. The perfect retreat for the most discerning buyer.",
+    "images": [
+      "https://picsum.photos/seed/villa-océane-0/800/600",
+      "https://picsum.photos/seed/villa-océane-1/800/600",
+      "https://picsum.photos/seed/villa-océane-2/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/villa-océane",
+    "tags": [
+      "vineyard",
+      "ski-in/ski-out",
+      "spa",
+      "smart home",
+      "tennis court"
+    ]
+  },
+  {
+    "id": "maison-royale",
+    "title": "Maison Royale",
+    "location": "Monaco",
+    "price": "€120,000,000",
+    "price_raw": 120000000,
+    "currency": "EUR",
+    "bedrooms": 8,
+    "bathrooms": 4,
+    "surface_m2": 3730,
+    "property_type": "Mansion",
+    "description": "An extraordinary residence offering unparalleled luxury and breathtaking views. This masterfully designed property features the finest materials and craftsmanship throughout, creating an atmosphere of refined elegance.",
+    "images": [
+      "https://picsum.photos/seed/maison-royale-0/800/600",
+      "https://picsum.photos/seed/maison-royale-1/800/600",
+      "https://picsum.photos/seed/maison-royale-2/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/maison-royale",
+    "tags": [
+      "tennis court",
+      "garden",
+      "staff quarters",
+      "golf course",
+      "rooftop terrace",
+      "elevator"
+    ]
+  },
+  {
+    "id": "the-hamptons-estate",
+    "title": "The Hamptons Estate",
+    "location": "New York, USA",
+    "price": "$5,800,000",
+    "price_raw": 5800000,
+    "currency": "USD",
+    "bedrooms": 13,
+    "bathrooms": 3,
+    "surface_m2": 3095,
+    "property_type": "Estate",
+    "description": "An iconic residence that redefines luxury living. From the grand entrance to the meticulously landscaped gardens, every element reflects sophistication and attention to detail at the highest level.",
+    "images": [
+      "https://picsum.photos/seed/the-hamptons-estate-0/800/600",
+      "https://picsum.photos/seed/the-hamptons-estate-1/800/600",
+      "https://picsum.photos/seed/the-hamptons-estate-2/800/600",
+      "https://picsum.photos/seed/the-hamptons-estate-3/800/600",
+      "https://picsum.photos/seed/the-hamptons-estate-4/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/the-hamptons-estate",
+    "tags": [
+      "wine cellar",
+      "pool",
+      "marina",
+      "golf course",
+      "infinity pool"
+    ]
+  },
+  {
+    "id": "villa-paradiso",
+    "title": "Villa Paradiso",
+    "location": "Sardinia, Italy",
+    "price": "€42,000,000",
+    "price_raw": 42000000,
+    "currency": "EUR",
+    "bedrooms": 13,
+    "bathrooms": 4,
+    "surface_m2": 2020,
+    "property_type": "Mansion",
+    "description": "This architectural masterpiece sits on a prime plot with sweeping views. Featuring state-of-the-art technology, premium finishes, and generous living spaces designed for both entertainment and privacy.",
+    "images": [
+      "https://picsum.photos/seed/villa-paradiso-0/800/600",
+      "https://picsum.photos/seed/villa-paradiso-1/800/600",
+      "https://picsum.photos/seed/villa-paradiso-2/800/600",
+      "https://picsum.photos/seed/villa-paradiso-3/800/600",
+      "https://picsum.photos/seed/villa-paradiso-4/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/villa-paradiso",
+    "tags": [
+      "vineyard",
+      "tennis court",
+      "panoramic view",
+      "elevator",
+      "gym",
+      "staff quarters"
+    ]
+  },
+  {
+    "id": "château-mont-blanc",
+    "title": "Château Mont-Blanc",
+    "location": "Megève, France",
+    "price": "€8,900,000",
+    "price_raw": 8900000,
+    "currency": "EUR",
+    "bedrooms": 11,
+    "bathrooms": 12,
+    "surface_m2": 3133,
+    "property_type": "Château",
+    "description": "This architectural masterpiece sits on a prime plot with sweeping views. Featuring state-of-the-art technology, premium finishes, and generous living spaces designed for both entertainment and privacy.",
+    "images": [
+      "https://picsum.photos/seed/château-mont-blanc-0/800/600",
+      "https://picsum.photos/seed/château-mont-blanc-1/800/600",
+      "https://picsum.photos/seed/château-mont-blanc-2/800/600",
+      "https://picsum.photos/seed/château-mont-blanc-3/800/600",
+      "https://picsum.photos/seed/château-mont-blanc-4/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/château-mont-blanc",
+    "tags": [
+      "sea view",
+      "garden",
+      "staff quarters",
+      "golf course"
+    ]
+  },
+  {
+    "id": "the-crest",
+    "title": "The Crest",
+    "location": "Beverly Hills, USA",
+    "price": "$3,200,000",
+    "price_raw": 3200000,
+    "currency": "USD",
+    "bedrooms": 9,
+    "bathrooms": 5,
+    "surface_m2": 1068,
+    "property_type": "Penthouse",
+    "description": "A trophy property in an unrivaled setting. This magnificent residence offers resort-style amenities, stunning architecture, and seamless indoor-outdoor living at its finest.",
+    "images": [
+      "https://picsum.photos/seed/the-crest-0/800/600",
+      "https://picsum.photos/seed/the-crest-1/800/600",
+      "https://picsum.photos/seed/the-crest-2/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/the-crest",
+    "tags": [
+      "golf course",
+      "marina",
+      "spa",
+      "smart home"
+    ]
+  },
+  {
+    "id": "penthouse-azure",
+    "title": "Penthouse Azure",
+    "location": "London, UK",
+    "price": "£42,000,000",
+    "price_raw": 42000000,
+    "currency": "GBP",
+    "bedrooms": 12,
+    "bathrooms": 4,
+    "surface_m2": 2613,
+    "property_type": "Penthouse",
+    "description": "An iconic residence that redefines luxury living. From the grand entrance to the meticulously landscaped gardens, every element reflects sophistication and attention to detail at the highest level.",
+    "images": [
+      "https://picsum.photos/seed/penthouse-azure-0/800/600",
+      "https://picsum.photos/seed/penthouse-azure-1/800/600",
+      "https://picsum.photos/seed/penthouse-azure-2/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/penthouse-azure",
+    "tags": [
+      "private beach",
+      "smart home",
+      "tennis court",
+      "panoramic view"
+    ]
+  },
+  {
+    "id": "villa-thalassa",
+    "title": "Villa Thalassa",
+    "location": "Santorini, Greece",
+    "price": "€85,000,000",
+    "price_raw": 85000000,
+    "currency": "EUR",
+    "bedrooms": 6,
+    "bathrooms": 5,
+    "surface_m2": 603,
+    "property_type": "Château",
+    "description": "Nestled in one of the world's most prestigious locations, this exceptional property combines timeless architecture with modern amenities. Every detail has been carefully curated to provide the ultimate living experience.",
+    "images": [
+      "https://picsum.photos/seed/villa-thalassa-0/800/600",
+      "https://picsum.photos/seed/villa-thalassa-1/800/600",
+      "https://picsum.photos/seed/villa-thalassa-2/800/600",
+      "https://picsum.photos/seed/villa-thalassa-3/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/villa-thalassa",
+    "tags": [
+      "golf course",
+      "wine cellar",
+      "staff quarters",
+      "vineyard",
+      "marina"
+    ]
+  },
+  {
+    "id": "estate-primavera",
+    "title": "Estate Primavera",
+    "location": "Tuscany, Italy",
+    "price": "€55,000,000",
+    "price_raw": 55000000,
+    "currency": "EUR",
+    "bedrooms": 5,
+    "bathrooms": 3,
+    "surface_m2": 3148,
+    "property_type": "Estate",
+    "description": "Nestled in one of the world's most prestigious locations, this exceptional property combines timeless architecture with modern amenities. Every detail has been carefully curated to provide the ultimate living experience.",
+    "images": [
+      "https://picsum.photos/seed/estate-primavera-0/800/600",
+      "https://picsum.photos/seed/estate-primavera-1/800/600",
+      "https://picsum.photos/seed/estate-primavera-2/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/estate-primavera",
+    "tags": [
+      "elevator",
+      "golf course",
+      "rooftop terrace",
+      "ski-in/ski-out"
+    ]
+  },
+  {
+    "id": "the-oasis",
+    "title": "The Oasis",
+    "location": "Palm Jumeirah, Dubai",
+    "price": "$7,500,000",
+    "price_raw": 7500000,
+    "currency": "USD",
+    "bedrooms": 11,
+    "bathrooms": 10,
+    "surface_m2": 4912,
+    "property_type": "Château",
+    "description": "An iconic residence that redefines luxury living. From the grand entrance to the meticulously landscaped gardens, every element reflects sophistication and attention to detail at the highest level.",
+    "images": [
+      "https://picsum.photos/seed/the-oasis-0/800/600",
+      "https://picsum.photos/seed/the-oasis-1/800/600",
+      "https://picsum.photos/seed/the-oasis-2/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/the-oasis",
+    "tags": [
+      "vineyard",
+      "spa",
+      "panoramic view"
+    ]
+  },
+  {
+    "id": "villa-jade",
+    "title": "Villa Jade",
+    "location": "Bali, Indonesia",
+    "price": "$28,000,000",
+    "price_raw": 28000000,
+    "currency": "USD",
+    "bedrooms": 7,
+    "bathrooms": 5,
+    "surface_m2": 4877,
+    "property_type": "Villa",
+    "description": "An iconic residence that redefines luxury living. From the grand entrance to the meticulously landscaped gardens, every element reflects sophistication and attention to detail at the highest level.",
+    "images": [
+      "https://picsum.photos/seed/villa-jade-0/800/600",
+      "https://picsum.photos/seed/villa-jade-1/800/600",
+      "https://picsum.photos/seed/villa-jade-2/800/600",
+      "https://picsum.photos/seed/villa-jade-3/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/villa-jade",
+    "tags": [
+      "infinity pool",
+      "panoramic view",
+      "gym",
+      "spa",
+      "pool",
+      "staff quarters"
+    ]
+  },
+  {
+    "id": "maison-de-la-plage",
+    "title": "Maison de la Plage",
+    "location": "Ibiza, Spain",
+    "price": "€35,000,000",
+    "price_raw": 35000000,
+    "currency": "EUR",
+    "bedrooms": 12,
+    "bathrooms": 12,
+    "surface_m2": 3897,
+    "property_type": "Mansion",
+    "description": "An extraordinary residence offering unparalleled luxury and breathtaking views. This masterfully designed property features the finest materials and craftsmanship throughout, creating an atmosphere of refined elegance.",
+    "images": [
+      "https://picsum.photos/seed/maison-de-la-plage-0/800/600",
+      "https://picsum.photos/seed/maison-de-la-plage-1/800/600",
+      "https://picsum.photos/seed/maison-de-la-plage-2/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/maison-de-la-plage",
+    "tags": [
+      "wine cellar",
+      "garden",
+      "golf course",
+      "staff quarters",
+      "sea view"
+    ]
+  },
+  {
+    "id": "the-summit",
+    "title": "The Summit",
+    "location": "Aspen, USA",
+    "price": "$28,000,000",
+    "price_raw": 28000000,
+    "currency": "USD",
+    "bedrooms": 13,
+    "bathrooms": 9,
+    "surface_m2": 2308,
+    "property_type": "Villa",
+    "description": "Prestigious estate featuring elegant proportions, premium finishes, and breathtaking surroundings. A true sanctuary that offers the pinnacle of refined living.",
+    "images": [
+      "https://picsum.photos/seed/the-summit-0/800/600",
+      "https://picsum.photos/seed/the-summit-1/800/600",
+      "https://picsum.photos/seed/the-summit-2/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/the-summit",
+    "tags": [
+      "spa",
+      "staff quarters",
+      "ski-in/ski-out",
+      "sea view",
+      "home cinema"
+    ]
+  },
+  {
+    "id": "palazzo-reale",
+    "title": "Palazzo Reale",
+    "location": "Venice, Italy",
+    "price": "€5,800,000",
+    "price_raw": 5800000,
+    "currency": "EUR",
+    "bedrooms": 6,
+    "bathrooms": 7,
+    "surface_m2": 641,
+    "property_type": "Palace",
+    "description": "Spectacular property offering a rare combination of privacy, luxury, and location. The interiors showcase exquisite design with hand-selected materials from around the world.",
+    "images": [
+      "https://picsum.photos/seed/palazzo-reale-0/800/600",
+      "https://picsum.photos/seed/palazzo-reale-1/800/600",
+      "https://picsum.photos/seed/palazzo-reale-2/800/600",
+      "https://picsum.photos/seed/palazzo-reale-3/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/palazzo-reale",
+    "tags": [
+      "wine cellar",
+      "private beach",
+      "panoramic view"
+    ]
+  },
+  {
+    "id": "villa-magnolia",
+    "title": "Villa Magnolia",
+    "location": "Cap Ferrat, France",
+    "price": "€120,000,000",
+    "price_raw": 120000000,
+    "currency": "EUR",
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "surface_m2": 1612,
+    "property_type": "Villa",
+    "description": "An extraordinary residence offering unparalleled luxury and breathtaking views. This masterfully designed property features the finest materials and craftsmanship throughout, creating an atmosphere of refined elegance.",
+    "images": [
+      "https://picsum.photos/seed/villa-magnolia-0/800/600",
+      "https://picsum.photos/seed/villa-magnolia-1/800/600",
+      "https://picsum.photos/seed/villa-magnolia-2/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/villa-magnolia",
+    "tags": [
+      "private beach",
+      "spa",
+      "pool"
+    ]
+  },
+  {
+    "id": "the-residence",
+    "title": "The Residence",
+    "location": "Knightsbridge, London",
+    "price": "£6,900,000",
+    "price_raw": 6900000,
+    "currency": "GBP",
+    "bedrooms": 13,
+    "bathrooms": 11,
+    "surface_m2": 635,
+    "property_type": "Mansion",
+    "description": "An extraordinary residence offering unparalleled luxury and breathtaking views. This masterfully designed property features the finest materials and craftsmanship throughout, creating an atmosphere of refined elegance.",
+    "images": [
+      "https://picsum.photos/seed/the-residence-0/800/600",
+      "https://picsum.photos/seed/the-residence-1/800/600",
+      "https://picsum.photos/seed/the-residence-2/800/600",
+      "https://picsum.photos/seed/the-residence-3/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/the-residence",
+    "tags": [
+      "smart home",
+      "elevator",
+      "home cinema",
+      "sea view",
+      "vineyard"
+    ]
+  },
+  {
+    "id": "casa-bianca",
+    "title": "Casa Bianca",
+    "location": "Costa Smeralda, Italy",
+    "price": "€85,000,000",
+    "price_raw": 85000000,
+    "currency": "EUR",
+    "bedrooms": 10,
+    "bathrooms": 11,
+    "surface_m2": 754,
+    "property_type": "Palace",
+    "description": "A trophy property in an unrivaled setting. This magnificent residence offers resort-style amenities, stunning architecture, and seamless indoor-outdoor living at its finest.",
+    "images": [
+      "https://picsum.photos/seed/casa-bianca-0/800/600",
+      "https://picsum.photos/seed/casa-bianca-1/800/600",
+      "https://picsum.photos/seed/casa-bianca-2/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/casa-bianca",
+    "tags": [
+      "tennis court",
+      "private beach",
+      "marina"
+    ]
+  },
+  {
+    "id": "château-des-vignes",
+    "title": "Château des Vignes",
+    "location": "Bordeaux, France",
+    "price": "€9,500,000",
+    "price_raw": 9500000,
+    "currency": "EUR",
+    "bedrooms": 7,
+    "bathrooms": 7,
+    "surface_m2": 3268,
+    "property_type": "Château",
+    "description": "Prestigious estate featuring elegant proportions, premium finishes, and breathtaking surroundings. A true sanctuary that offers the pinnacle of refined living.",
+    "images": [
+      "https://picsum.photos/seed/château-des-vignes-0/800/600",
+      "https://picsum.photos/seed/château-des-vignes-1/800/600",
+      "https://picsum.photos/seed/château-des-vignes-2/800/600",
+      "https://picsum.photos/seed/château-des-vignes-3/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/château-des-vignes",
+    "tags": [
+      "home cinema",
+      "spa",
+      "elevator",
+      "infinity pool"
+    ]
+  },
+  {
+    "id": "villa-coral",
+    "title": "Villa Coral",
+    "location": "Turks and Caicos",
+    "price": "€35,000,000",
+    "price_raw": 35000000,
+    "currency": "EUR",
+    "bedrooms": 10,
+    "bathrooms": 7,
+    "surface_m2": 3915,
+    "property_type": "Estate",
+    "description": "Spectacular property offering a rare combination of privacy, luxury, and location. The interiors showcase exquisite design with hand-selected materials from around the world.",
+    "images": [
+      "https://picsum.photos/seed/villa-coral-0/800/600",
+      "https://picsum.photos/seed/villa-coral-1/800/600",
+      "https://picsum.photos/seed/villa-coral-2/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/villa-coral",
+    "tags": [
+      "marina",
+      "tennis court",
+      "wine cellar",
+      "gym"
+    ]
+  },
+  {
+    "id": "the-penthouse-collection",
+    "title": "The Penthouse Collection",
+    "location": "Manhattan, New York",
+    "price": "$120,000,000",
+    "price_raw": 120000000,
+    "currency": "USD",
+    "bedrooms": 10,
+    "bathrooms": 5,
+    "surface_m2": 3682,
+    "property_type": "Penthouse",
+    "description": "Nestled in one of the world's most prestigious locations, this exceptional property combines timeless architecture with modern amenities. Every detail has been carefully curated to provide the ultimate living experience.",
+    "images": [
+      "https://picsum.photos/seed/the-penthouse-collection-0/800/600",
+      "https://picsum.photos/seed/the-penthouse-collection-1/800/600",
+      "https://picsum.photos/seed/the-penthouse-collection-2/800/600",
+      "https://picsum.photos/seed/the-penthouse-collection-3/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/the-penthouse-collection",
+    "tags": [
+      "marina",
+      "vineyard",
+      "staff quarters",
+      "golf course"
+    ]
+  },
+  {
+    "id": "estate-montagne",
+    "title": "Estate Montagne",
+    "location": "Verbier, Switzerland",
+    "price": "CHF5,800,000",
+    "price_raw": 5800000,
+    "currency": "CHF",
+    "bedrooms": 12,
+    "bathrooms": 11,
+    "surface_m2": 4300,
+    "property_type": "Estate",
+    "description": "Nestled in one of the world's most prestigious locations, this exceptional property combines timeless architecture with modern amenities. Every detail has been carefully curated to provide the ultimate living experience.",
+    "images": [
+      "https://picsum.photos/seed/estate-montagne-0/800/600",
+      "https://picsum.photos/seed/estate-montagne-1/800/600",
+      "https://picsum.photos/seed/estate-montagne-2/800/600",
+      "https://picsum.photos/seed/estate-montagne-3/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/estate-montagne",
+    "tags": [
+      "staff quarters",
+      "ski-in/ski-out",
+      "infinity pool"
+    ]
+  },
+  {
+    "id": "villa-émeraude",
+    "title": "Villa Émeraude",
+    "location": "Provence, France",
+    "price": "€150,000,000",
+    "price_raw": 150000000,
+    "currency": "EUR",
+    "bedrooms": 10,
+    "bathrooms": 4,
+    "surface_m2": 1014,
+    "property_type": "Château",
+    "description": "This architectural masterpiece sits on a prime plot with sweeping views. Featuring state-of-the-art technology, premium finishes, and generous living spaces designed for both entertainment and privacy.",
+    "images": [
+      "https://picsum.photos/seed/villa-émeraude-0/800/600",
+      "https://picsum.photos/seed/villa-émeraude-1/800/600",
+      "https://picsum.photos/seed/villa-émeraude-2/800/600",
+      "https://picsum.photos/seed/villa-émeraude-3/800/600",
+      "https://picsum.photos/seed/villa-émeraude-4/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/villa-émeraude",
+    "tags": [
+      "ski-in/ski-out",
+      "panoramic view",
+      "home cinema",
+      "garden"
+    ]
+  },
+  {
+    "id": "palazzo-adriatico",
+    "title": "Palazzo Adriatico",
+    "location": "Dubrovnik, Croatia",
+    "price": "€2,500,000",
+    "price_raw": 2500000,
+    "currency": "EUR",
+    "bedrooms": 9,
+    "bathrooms": 10,
+    "surface_m2": 4680,
+    "property_type": "Palace",
+    "description": "An extraordinary residence offering unparalleled luxury and breathtaking views. This masterfully designed property features the finest materials and craftsmanship throughout, creating an atmosphere of refined elegance.",
+    "images": [
+      "https://picsum.photos/seed/palazzo-adriatico-0/800/600",
+      "https://picsum.photos/seed/palazzo-adriatico-1/800/600",
+      "https://picsum.photos/seed/palazzo-adriatico-2/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/palazzo-adriatico",
+    "tags": [
+      "wine cellar",
+      "home cinema",
+      "ski-in/ski-out"
+    ]
+  },
+  {
+    "id": "the-cliff-house",
+    "title": "The Cliff House",
+    "location": "Big Sur, USA",
+    "price": "$22,000,000",
+    "price_raw": 22000000,
+    "currency": "USD",
+    "bedrooms": 13,
+    "bathrooms": 10,
+    "surface_m2": 3463,
+    "property_type": "Château",
+    "description": "This architectural masterpiece sits on a prime plot with sweeping views. Featuring state-of-the-art technology, premium finishes, and generous living spaces designed for both entertainment and privacy.",
+    "images": [
+      "https://picsum.photos/seed/the-cliff-house-0/800/600",
+      "https://picsum.photos/seed/the-cliff-house-1/800/600",
+      "https://picsum.photos/seed/the-cliff-house-2/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/the-cliff-house",
+    "tags": [
+      "home cinema",
+      "infinity pool",
+      "smart home",
+      "tennis court",
+      "wine cellar"
+    ]
+  },
+  {
+    "id": "villa-diamant",
+    "title": "Villa Diamant",
+    "location": "Côte d'Azur, France",
+    "price": "€22,000,000",
+    "price_raw": 22000000,
+    "currency": "EUR",
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "surface_m2": 1879,
+    "property_type": "Mansion",
+    "description": "A rare gem in a coveted location, this stunning property boasts magnificent interiors, expansive outdoor spaces, and world-class amenities. The perfect retreat for the most discerning buyer.",
+    "images": [
+      "https://picsum.photos/seed/villa-diamant-0/800/600",
+      "https://picsum.photos/seed/villa-diamant-1/800/600",
+      "https://picsum.photos/seed/villa-diamant-2/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/villa-diamant",
+    "tags": [
+      "smart home",
+      "sea view",
+      "pool",
+      "home cinema"
+    ]
+  },
+  {
+    "id": "casa-tropical",
+    "title": "Casa Tropical",
+    "location": "Tulum, Mexico",
+    "price": "$68,000,000",
+    "price_raw": 68000000,
+    "currency": "USD",
+    "bedrooms": 10,
+    "bathrooms": 8,
+    "surface_m2": 4926,
+    "property_type": "Villa",
+    "description": "Spectacular property offering a rare combination of privacy, luxury, and location. The interiors showcase exquisite design with hand-selected materials from around the world.",
+    "images": [
+      "https://picsum.photos/seed/casa-tropical-0/800/600",
+      "https://picsum.photos/seed/casa-tropical-1/800/600",
+      "https://picsum.photos/seed/casa-tropical-2/800/600",
+      "https://picsum.photos/seed/casa-tropical-3/800/600",
+      "https://picsum.photos/seed/casa-tropical-4/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/casa-tropical",
+    "tags": [
+      "staff quarters",
+      "wine cellar",
+      "elevator",
+      "helipad"
+    ]
+  },
+  {
+    "id": "the-grand-estate",
+    "title": "The Grand Estate",
+    "location": "Cotswolds, UK",
+    "price": "£22,000,000",
+    "price_raw": 22000000,
+    "currency": "GBP",
+    "bedrooms": 11,
+    "bathrooms": 12,
+    "surface_m2": 542,
+    "property_type": "Estate",
+    "description": "A trophy property in an unrivaled setting. This magnificent residence offers resort-style amenities, stunning architecture, and seamless indoor-outdoor living at its finest.",
+    "images": [
+      "https://picsum.photos/seed/the-grand-estate-0/800/600",
+      "https://picsum.photos/seed/the-grand-estate-1/800/600",
+      "https://picsum.photos/seed/the-grand-estate-2/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/the-grand-estate",
+    "tags": [
+      "home cinema",
+      "smart home",
+      "staff quarters",
+      "marina",
+      "rooftop terrace"
+    ]
+  },
+  {
+    "id": "villa-sunset",
+    "title": "Villa Sunset",
+    "location": "Positano, Italy",
+    "price": "€4,500,000",
+    "price_raw": 4500000,
+    "currency": "EUR",
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "surface_m2": 3655,
+    "property_type": "Estate",
+    "description": "An iconic residence that redefines luxury living. From the grand entrance to the meticulously landscaped gardens, every element reflects sophistication and attention to detail at the highest level.",
+    "images": [
+      "https://picsum.photos/seed/villa-sunset-0/800/600",
+      "https://picsum.photos/seed/villa-sunset-1/800/600",
+      "https://picsum.photos/seed/villa-sunset-2/800/600",
+      "https://picsum.photos/seed/villa-sunset-3/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/villa-sunset",
+    "tags": [
+      "golf course",
+      "rooftop terrace",
+      "staff quarters"
+    ]
+  },
+  {
+    "id": "maison-étoile",
+    "title": "Maison Étoile",
+    "location": "Paris, France",
+    "price": "€85,000,000",
+    "price_raw": 85000000,
+    "currency": "EUR",
+    "bedrooms": 10,
+    "bathrooms": 9,
+    "surface_m2": 1513,
+    "property_type": "Mansion",
+    "description": "Prestigious estate featuring elegant proportions, premium finishes, and breathtaking surroundings. A true sanctuary that offers the pinnacle of refined living.",
+    "images": [
+      "https://picsum.photos/seed/maison-étoile-0/800/600",
+      "https://picsum.photos/seed/maison-étoile-1/800/600",
+      "https://picsum.photos/seed/maison-étoile-2/800/600",
+      "https://picsum.photos/seed/maison-étoile-3/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/maison-étoile",
+    "tags": [
+      "ski-in/ski-out",
+      "wine cellar",
+      "staff quarters",
+      "gym",
+      "golf course",
+      "pool"
+    ]
+  },
+  {
+    "id": "the-waterfront",
+    "title": "The Waterfront",
+    "location": "Sydney, Australia",
+    "price": "A$6,900,000",
+    "price_raw": 6900000,
+    "currency": "AUD",
+    "bedrooms": 13,
+    "bathrooms": 11,
+    "surface_m2": 4558,
+    "property_type": "Mansion",
+    "description": "Spectacular property offering a rare combination of privacy, luxury, and location. The interiors showcase exquisite design with hand-selected materials from around the world.",
+    "images": [
+      "https://picsum.photos/seed/the-waterfront-0/800/600",
+      "https://picsum.photos/seed/the-waterfront-1/800/600",
+      "https://picsum.photos/seed/the-waterfront-2/800/600",
+      "https://picsum.photos/seed/the-waterfront-3/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/the-waterfront",
+    "tags": [
+      "elevator",
+      "home cinema",
+      "wine cellar",
+      "ski-in/ski-out",
+      "vineyard",
+      "tennis court"
+    ]
+  },
+  {
+    "id": "villa-soleil",
+    "title": "Villa Soleil",
+    "location": "Nice, France",
+    "price": "€9,500,000",
+    "price_raw": 9500000,
+    "currency": "EUR",
+    "bedrooms": 4,
+    "bathrooms": 6,
+    "surface_m2": 1910,
+    "property_type": "Penthouse",
+    "description": "An iconic residence that redefines luxury living. From the grand entrance to the meticulously landscaped gardens, every element reflects sophistication and attention to detail at the highest level.",
+    "images": [
+      "https://picsum.photos/seed/villa-soleil-0/800/600",
+      "https://picsum.photos/seed/villa-soleil-1/800/600",
+      "https://picsum.photos/seed/villa-soleil-2/800/600",
+      "https://picsum.photos/seed/villa-soleil-3/800/600",
+      "https://picsum.photos/seed/villa-soleil-4/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/villa-soleil",
+    "tags": [
+      "garden",
+      "vineyard",
+      "private beach",
+      "marina"
+    ]
+  },
+  {
+    "id": "palazzo-versace",
+    "title": "Palazzo Versace",
+    "location": "Gold Coast, Australia",
+    "price": "A$85,000,000",
+    "price_raw": 85000000,
+    "currency": "AUD",
+    "bedrooms": 10,
+    "bathrooms": 7,
+    "surface_m2": 1016,
+    "property_type": "Palace",
+    "description": "Spectacular property offering a rare combination of privacy, luxury, and location. The interiors showcase exquisite design with hand-selected materials from around the world.",
+    "images": [
+      "https://picsum.photos/seed/palazzo-versace-0/800/600",
+      "https://picsum.photos/seed/palazzo-versace-1/800/600",
+      "https://picsum.photos/seed/palazzo-versace-2/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/palazzo-versace",
+    "tags": [
+      "elevator",
+      "home cinema",
+      "private beach",
+      "panoramic view",
+      "rooftop terrace",
+      "vineyard"
+    ]
+  },
+  {
+    "id": "estate-royal",
+    "title": "Estate Royal",
+    "location": "Geneva, Switzerland",
+    "price": "CHF5,800,000",
+    "price_raw": 5800000,
+    "currency": "CHF",
+    "bedrooms": 14,
+    "bathrooms": 11,
+    "surface_m2": 4905,
+    "property_type": "Estate",
+    "description": "Spectacular property offering a rare combination of privacy, luxury, and location. The interiors showcase exquisite design with hand-selected materials from around the world.",
+    "images": [
+      "https://picsum.photos/seed/estate-royal-0/800/600",
+      "https://picsum.photos/seed/estate-royal-1/800/600",
+      "https://picsum.photos/seed/estate-royal-2/800/600",
+      "https://picsum.photos/seed/estate-royal-3/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/estate-royal",
+    "tags": [
+      "spa",
+      "tennis court",
+      "private beach",
+      "ski-in/ski-out",
+      "marina",
+      "golf course"
+    ]
+  },
+  {
+    "id": "villa-luna",
+    "title": "Villa Luna",
+    "location": "Capri, Italy",
+    "price": "€95,000,000",
+    "price_raw": 95000000,
+    "currency": "EUR",
+    "bedrooms": 5,
+    "bathrooms": 4,
+    "surface_m2": 3682,
+    "property_type": "Palace",
+    "description": "Prestigious estate featuring elegant proportions, premium finishes, and breathtaking surroundings. A true sanctuary that offers the pinnacle of refined living.",
+    "images": [
+      "https://picsum.photos/seed/villa-luna-0/800/600",
+      "https://picsum.photos/seed/villa-luna-1/800/600",
+      "https://picsum.photos/seed/villa-luna-2/800/600",
+      "https://picsum.photos/seed/villa-luna-3/800/600",
+      "https://picsum.photos/seed/villa-luna-4/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/villa-luna",
+    "tags": [
+      "elevator",
+      "panoramic view",
+      "tennis court",
+      "vineyard",
+      "golf course",
+      "home cinema"
+    ]
+  },
+  {
+    "id": "the-manor",
+    "title": "The Manor",
+    "location": "Hampstead, London",
+    "price": "£85,000,000",
+    "price_raw": 85000000,
+    "currency": "GBP",
+    "bedrooms": 5,
+    "bathrooms": 5,
+    "surface_m2": 2585,
+    "property_type": "Mansion",
+    "description": "Spectacular property offering a rare combination of privacy, luxury, and location. The interiors showcase exquisite design with hand-selected materials from around the world.",
+    "images": [
+      "https://picsum.photos/seed/the-manor-0/800/600",
+      "https://picsum.photos/seed/the-manor-1/800/600",
+      "https://picsum.photos/seed/the-manor-2/800/600",
+      "https://picsum.photos/seed/the-manor-3/800/600",
+      "https://picsum.photos/seed/the-manor-4/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/the-manor",
+    "tags": [
+      "home cinema",
+      "sea view",
+      "garden",
+      "private beach",
+      "golf course",
+      "marina"
+    ]
+  },
+  {
+    "id": "casa-panorama",
+    "title": "Casa Panorama",
+    "location": "Mallorca, Spain",
+    "price": "€6,900,000",
+    "price_raw": 6900000,
+    "currency": "EUR",
+    "bedrooms": 10,
+    "bathrooms": 9,
+    "surface_m2": 2729,
+    "property_type": "Villa",
+    "description": "An iconic residence that redefines luxury living. From the grand entrance to the meticulously landscaped gardens, every element reflects sophistication and attention to detail at the highest level.",
+    "images": [
+      "https://picsum.photos/seed/casa-panorama-0/800/600",
+      "https://picsum.photos/seed/casa-panorama-1/800/600",
+      "https://picsum.photos/seed/casa-panorama-2/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/casa-panorama",
+    "tags": [
+      "spa",
+      "wine cellar",
+      "tennis court",
+      "helipad"
+    ]
+  },
+  {
+    "id": "château-lumière",
+    "title": "Château Lumière",
+    "location": "Cannes, France",
+    "price": "€28,000,000",
+    "price_raw": 28000000,
+    "currency": "EUR",
+    "bedrooms": 7,
+    "bathrooms": 6,
+    "surface_m2": 1170,
+    "property_type": "Château",
+    "description": "An extraordinary residence offering unparalleled luxury and breathtaking views. This masterfully designed property features the finest materials and craftsmanship throughout, creating an atmosphere of refined elegance.",
+    "images": [
+      "https://picsum.photos/seed/château-lumière-0/800/600",
+      "https://picsum.photos/seed/château-lumière-1/800/600",
+      "https://picsum.photos/seed/château-lumière-2/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/château-lumière",
+    "tags": [
+      "private beach",
+      "spa",
+      "pool",
+      "wine cellar",
+      "vineyard"
+    ]
+  },
+  {
+    "id": "villa-aqua",
+    "title": "Villa Aqua",
+    "location": "Phuket, Thailand",
+    "price": "£4,500,000",
+    "price_raw": 4500000,
+    "currency": "GBP",
+    "bedrooms": 11,
+    "bathrooms": 12,
+    "surface_m2": 4034,
+    "property_type": "Villa",
+    "description": "An extraordinary residence offering unparalleled luxury and breathtaking views. This masterfully designed property features the finest materials and craftsmanship throughout, creating an atmosphere of refined elegance.",
+    "images": [
+      "https://picsum.photos/seed/villa-aqua-0/800/600",
+      "https://picsum.photos/seed/villa-aqua-1/800/600",
+      "https://picsum.photos/seed/villa-aqua-2/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/villa-aqua",
+    "tags": [
+      "sea view",
+      "smart home",
+      "private beach",
+      "spa"
+    ]
+  },
+  {
+    "id": "the-beacon",
+    "title": "The Beacon",
+    "location": "Miami Beach, USA",
+    "price": "$2,500,000",
+    "price_raw": 2500000,
+    "currency": "USD",
+    "bedrooms": 15,
+    "bathrooms": 5,
+    "surface_m2": 4469,
+    "property_type": "Mansion",
+    "description": "An extraordinary residence offering unparalleled luxury and breathtaking views. This masterfully designed property features the finest materials and craftsmanship throughout, creating an atmosphere of refined elegance.",
+    "images": [
+      "https://picsum.photos/seed/the-beacon-0/800/600",
+      "https://picsum.photos/seed/the-beacon-1/800/600",
+      "https://picsum.photos/seed/the-beacon-2/800/600",
+      "https://picsum.photos/seed/the-beacon-3/800/600",
+      "https://picsum.photos/seed/the-beacon-4/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/the-beacon",
+    "tags": [
+      "wine cellar",
+      "helipad",
+      "private beach",
+      "rooftop terrace",
+      "sea view"
+    ]
+  },
+  {
+    "id": "domaine-des-oliviers",
+    "title": "Domaine des Oliviers",
+    "location": "Grasse, France",
+    "price": "€22,000,000",
+    "price_raw": 22000000,
+    "currency": "EUR",
+    "bedrooms": 6,
+    "bathrooms": 5,
+    "surface_m2": 727,
+    "property_type": "Estate",
+    "description": "An iconic residence that redefines luxury living. From the grand entrance to the meticulously landscaped gardens, every element reflects sophistication and attention to detail at the highest level.",
+    "images": [
+      "https://picsum.photos/seed/domaine-des-oliviers-0/800/600",
+      "https://picsum.photos/seed/domaine-des-oliviers-1/800/600",
+      "https://picsum.photos/seed/domaine-des-oliviers-2/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/domaine-des-oliviers",
+    "tags": [
+      "tennis court",
+      "golf course",
+      "ski-in/ski-out",
+      "pool",
+      "elevator"
+    ]
+  },
+  {
+    "id": "villa-celeste",
+    "title": "Villa Celeste",
+    "location": "Porto Cervo, Italy",
+    "price": "€55,000,000",
+    "price_raw": 55000000,
+    "currency": "EUR",
+    "bedrooms": 5,
+    "bathrooms": 6,
+    "surface_m2": 3543,
+    "property_type": "Mansion",
+    "description": "Prestigious estate featuring elegant proportions, premium finishes, and breathtaking surroundings. A true sanctuary that offers the pinnacle of refined living.",
+    "images": [
+      "https://picsum.photos/seed/villa-celeste-0/800/600",
+      "https://picsum.photos/seed/villa-celeste-1/800/600",
+      "https://picsum.photos/seed/villa-celeste-2/800/600",
+      "https://picsum.photos/seed/villa-celeste-3/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/villa-celeste",
+    "tags": [
+      "private beach",
+      "helipad",
+      "spa",
+      "tennis court"
+    ]
+  },
+  {
+    "id": "the-heritage",
+    "title": "The Heritage",
+    "location": "Edinburgh, UK",
+    "price": "£28,000,000",
+    "price_raw": 28000000,
+    "currency": "GBP",
+    "bedrooms": 11,
+    "bathrooms": 10,
+    "surface_m2": 4138,
+    "property_type": "Villa",
+    "description": "An extraordinary residence offering unparalleled luxury and breathtaking views. This masterfully designed property features the finest materials and craftsmanship throughout, creating an atmosphere of refined elegance.",
+    "images": [
+      "https://picsum.photos/seed/the-heritage-0/800/600",
+      "https://picsum.photos/seed/the-heritage-1/800/600",
+      "https://picsum.photos/seed/the-heritage-2/800/600",
+      "https://picsum.photos/seed/the-heritage-3/800/600"
+    ],
+    "url": "https://www.jamesedition.com/real_estate/the-heritage",
+    "tags": [
+      "staff quarters",
+      "elevator",
+      "pool",
+      "private beach",
+      "helipad"
+    ]
+  }
+]

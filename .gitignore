@@ -18,3 +18,19 @@ venv/
 dist/
 build/
 *.log
+
+# Xcode
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Scraper assets (too large for repo)
+assets/images/
+
+# Swift Package Manager
+.build/
+Packages/

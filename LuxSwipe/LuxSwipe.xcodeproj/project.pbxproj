@@ -1,0 +1,418 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0A9EE334A0BE996ECD46B204 /* SwipeAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FD3F53268E069806F1AF3AB /* SwipeAction.swift */; };
+		2D6D770C1C04AEB28A79981A /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B24D748776EECD420EB7CEB2 /* HapticManager.swift */; };
+		2D8FAF4B32A7887B60BB8932 /* properties.json in Resources */ = {isa = PBXBuildFile; fileRef = 0B05F52168598F07C3201FFB /* properties.json */; };
+		394CD64B0A14F805756357BF /* DataLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 033EDC5E643F82091C3B045E /* DataLoader.swift */; };
+		45AB561E7245F43279280C1D /* CardStackView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C17CDD6651A258436F34AEEA /* CardStackView.swift */; };
+		473AC7325FD57AD7A0A4E723 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1627E5D54A98E5DE9C944E1D /* ContentView.swift */; };
+		6810C2F14BAE39E316AB5858 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFD11B38E91D268A6DB18110 /* DesignSystem.swift */; };
+		7785211192BEF2AA23890083 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45C738E3AAAB771E386B83E7 /* OnboardingView.swift */; };
+		7A42CFB08E4EF37DB612C75F /* LuxSwipeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A21D254C28637910EE81CE6 /* LuxSwipeApp.swift */; };
+		8E588705CA3509491522E318 /* TagPillView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0307CD411E8759DB18753991 /* TagPillView.swift */; };
+		8F3BB0C2EB750F7529271179 /* SavedPropertiesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 857A0AA39FC8B0F8F10F1992 /* SavedPropertiesView.swift */; };
+		9CF0082768F005C7D71144FF /* Property.swift in Sources */ = {isa = PBXBuildFile; fileRef = 789C77D73936BFD21322EF3E /* Property.swift */; };
+		AF84DB9C5DE2E146AD7916AA /* PropertyDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2187EFE51D613CB3BB7B83A9 /* PropertyDetailView.swift */; };
+		B51FF1942A3888F7CE0F0F21 /* PropertyStatRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D3B2255FE2EBDFDC437689A /* PropertyStatRow.swift */; };
+		BE6212126ECC5C16A6330A10 /* ActionButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB9B94CB2E482D0D6A8F6A2F /* ActionButton.swift */; };
+		C8168BF74B8741138CB69A35 /* SwipeCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA28432B58A9CB0BE22C5FD9 /* SwipeCardView.swift */; };
+		E585F097C8EE1D9719F67A25 /* SwipeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B107DF65F77A0A4084725470 /* SwipeViewModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0307CD411E8759DB18753991 /* TagPillView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagPillView.swift; sourceTree = "<group>"; };
+		033EDC5E643F82091C3B045E /* DataLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataLoader.swift; sourceTree = "<group>"; };
+		0B05F52168598F07C3201FFB /* properties.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = properties.json; sourceTree = "<group>"; };
+		1627E5D54A98E5DE9C944E1D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		2187EFE51D613CB3BB7B83A9 /* PropertyDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PropertyDetailView.swift; sourceTree = "<group>"; };
+		2D3B2255FE2EBDFDC437689A /* PropertyStatRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PropertyStatRow.swift; sourceTree = "<group>"; };
+		45C738E3AAAB771E386B83E7 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		4FD3F53268E069806F1AF3AB /* SwipeAction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwipeAction.swift; sourceTree = "<group>"; };
+		789C77D73936BFD21322EF3E /* Property.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Property.swift; sourceTree = "<group>"; };
+		7A21D254C28637910EE81CE6 /* LuxSwipeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LuxSwipeApp.swift; sourceTree = "<group>"; };
+		857A0AA39FC8B0F8F10F1992 /* SavedPropertiesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedPropertiesView.swift; sourceTree = "<group>"; };
+		B107DF65F77A0A4084725470 /* SwipeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwipeViewModel.swift; sourceTree = "<group>"; };
+		B24D748776EECD420EB7CEB2 /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticManager.swift; sourceTree = "<group>"; };
+		BE5C7596623E285B4A708C16 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		BFD11B38E91D268A6DB18110 /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		C17CDD6651A258436F34AEEA /* CardStackView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardStackView.swift; sourceTree = "<group>"; };
+		CA28432B58A9CB0BE22C5FD9 /* SwipeCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwipeCardView.swift; sourceTree = "<group>"; };
+		D2CF182E47EB9E4197207B73 /* LuxSwipe.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LuxSwipe.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FB9B94CB2E482D0D6A8F6A2F /* ActionButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionButton.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		01B033F8CF9D6A6ACD336570 = {
+			isa = PBXGroup;
+			children = (
+				8C7C53776B7BD781626F9C8D /* LuxSwipe */,
+				68CDC634BFC2DF86A1EC6D60 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		33452B770428C46F0DC81480 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				0B05F52168598F07C3201FFB /* properties.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		68CDC634BFC2DF86A1EC6D60 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D2CF182E47EB9E4197207B73 /* LuxSwipe.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8C7C53776B7BD781626F9C8D /* LuxSwipe */ = {
+			isa = PBXGroup;
+			children = (
+				1627E5D54A98E5DE9C944E1D /* ContentView.swift */,
+				BE5C7596623E285B4A708C16 /* Info.plist */,
+				7A21D254C28637910EE81CE6 /* LuxSwipeApp.swift */,
+				9B502B8A05AA381D2711E539 /* Components */,
+				D54A666D622D59712B644A79 /* Models */,
+				33452B770428C46F0DC81480 /* Resources */,
+				C2505A32B97E64E93E563B05 /* Utils */,
+				CB1F9A264BE6101FDA9EC26F /* ViewModels */,
+				E457B5DF0F7B0677A9E82D08 /* Views */,
+			);
+			path = LuxSwipe;
+			sourceTree = "<group>";
+		};
+		9B502B8A05AA381D2711E539 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				FB9B94CB2E482D0D6A8F6A2F /* ActionButton.swift */,
+				2D3B2255FE2EBDFDC437689A /* PropertyStatRow.swift */,
+				0307CD411E8759DB18753991 /* TagPillView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		C2505A32B97E64E93E563B05 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				033EDC5E643F82091C3B045E /* DataLoader.swift */,
+				BFD11B38E91D268A6DB18110 /* DesignSystem.swift */,
+				B24D748776EECD420EB7CEB2 /* HapticManager.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		CB1F9A264BE6101FDA9EC26F /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				B107DF65F77A0A4084725470 /* SwipeViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		D54A666D622D59712B644A79 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				789C77D73936BFD21322EF3E /* Property.swift */,
+				4FD3F53268E069806F1AF3AB /* SwipeAction.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		E457B5DF0F7B0677A9E82D08 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				C17CDD6651A258436F34AEEA /* CardStackView.swift */,
+				45C738E3AAAB771E386B83E7 /* OnboardingView.swift */,
+				2187EFE51D613CB3BB7B83A9 /* PropertyDetailView.swift */,
+				857A0AA39FC8B0F8F10F1992 /* SavedPropertiesView.swift */,
+				CA28432B58A9CB0BE22C5FD9 /* SwipeCardView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5D4AEE0CE44FD1D26EBA6FDF /* LuxSwipe */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 69F52936CAE32F5C5E5E3A7C /* Build configuration list for PBXNativeTarget "LuxSwipe" */;
+			buildPhases = (
+				787CD41D95847C048CA09351 /* Sources */,
+				D66738FCD4C9846E1445906A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LuxSwipe;
+			packageProductDependencies = (
+			);
+			productName = LuxSwipe;
+			productReference = D2CF182E47EB9E4197207B73 /* LuxSwipe.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		06FB48EF2844E0BF5F3ABB4D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					5D4AEE0CE44FD1D26EBA6FDF = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = C3A3A1044F7C5E2EFB6C2BDD /* Build configuration list for PBXProject "LuxSwipe" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 01B033F8CF9D6A6ACD336570;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 68CDC634BFC2DF86A1EC6D60 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5D4AEE0CE44FD1D26EBA6FDF /* LuxSwipe */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D66738FCD4C9846E1445906A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2D8FAF4B32A7887B60BB8932 /* properties.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		787CD41D95847C048CA09351 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BE6212126ECC5C16A6330A10 /* ActionButton.swift in Sources */,
+				45AB561E7245F43279280C1D /* CardStackView.swift in Sources */,
+				473AC7325FD57AD7A0A4E723 /* ContentView.swift in Sources */,
+				394CD64B0A14F805756357BF /* DataLoader.swift in Sources */,
+				6810C2F14BAE39E316AB5858 /* DesignSystem.swift in Sources */,
+				2D6D770C1C04AEB28A79981A /* HapticManager.swift in Sources */,
+				7A42CFB08E4EF37DB612C75F /* LuxSwipeApp.swift in Sources */,
+				7785211192BEF2AA23890083 /* OnboardingView.swift in Sources */,
+				9CF0082768F005C7D71144FF /* Property.swift in Sources */,
+				AF84DB9C5DE2E146AD7916AA /* PropertyDetailView.swift in Sources */,
+				B51FF1942A3888F7CE0F0F21 /* PropertyStatRow.swift in Sources */,
+				8F3BB0C2EB750F7529271179 /* SavedPropertiesView.swift in Sources */,
+				0A9EE334A0BE996ECD46B204 /* SwipeAction.swift in Sources */,
+				C8168BF74B8741138CB69A35 /* SwipeCardView.swift in Sources */,
+				E585F097C8EE1D9719F67A25 /* SwipeViewModel.swift in Sources */,
+				8E588705CA3509491522E318 /* TagPillView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		5EA3CCEE4B73A1B87810ADA7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		889FD7BFFEAA34F9F09A5AE1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = LuxSwipe/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.luxswipe.app;
+				SDKROOT = iphoneos;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE = NO;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		E942953C816E931C2D4A295E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F12A3A2D50508F7D49B3200C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = LuxSwipe/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.luxswipe.app;
+				SDKROOT = iphoneos;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE = NO;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		69F52936CAE32F5C5E5E3A7C /* Build configuration list for PBXNativeTarget "LuxSwipe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				889FD7BFFEAA34F9F09A5AE1 /* Debug */,
+				F12A3A2D50508F7D49B3200C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C3A3A1044F7C5E2EFB6C2BDD /* Build configuration list for PBXProject "LuxSwipe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E942953C816E931C2D4A295E /* Debug */,
+				5EA3CCEE4B73A1B87810ADA7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 06FB48EF2844E0BF5F3ABB4D /* Project object */;
+}
