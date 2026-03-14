@@ -9,16 +9,21 @@ workflows:
         XCODE_PROJECT: "LuxSwipe/LuxSwipe.xcodeproj"
         XCODE_SCHEME: "LuxSwipe"
     scripts:
-      - name: Build iOS app
+      - name: Build for simulator
         script: |
           xcodebuild build \
             -project "$XCODE_PROJECT" \
             -scheme "$XCODE_SCHEME" \
-            -sdk iphoneos \
-            -destination 'generic/platform=iOS' \
+            -sdk iphonesimulator \
+            -destination 'platform=iOS Simulator,name=iPhone 15 Pro' \
+            -derivedDataPath build \
             CODE_SIGN_IDENTITY="" \
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGNING_ALLOWED=NO
+      - name: Package simulator app
+        script: |
+          cd build/Build/Products/Debug-iphonesimulator
+          zip -r /tmp/LuxSwipe.zip LuxSwipe.app
     artifacts:
-      - build/ios/ipa/*.ipa
+      - /tmp/LuxSwipe.zip
       - /tmp/xcodebuild_logs/*.log
