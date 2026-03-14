@@ -1,0 +1,17 @@
+{
+  "name": "application-iphone-dream-estate",
+  "version": "1.0.0",
+  "description": "application iphone dream estate",
+  "main": "src/App.js",
+  "scripts": {
+    "start": "npx expo start",
+    "android": "npx expo start --android",
+    "ios": "npx expo start --ios"
+  },
+  "dependencies": {
+    "expo": "latest",
+    "react": "latest",
+    "react-native": "latest",
+    "@react-navigation/native": "latest"
+  }
+}
